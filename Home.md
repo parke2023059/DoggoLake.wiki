@@ -34,9 +34,11 @@ Jobs:
 
 
 Current:
+## Juniors
 - Talon P.
 - Luke T.
 
+##Seniors
 - Parker F.
 - Jayson Z.
 
