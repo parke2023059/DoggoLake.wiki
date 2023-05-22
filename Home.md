@@ -26,7 +26,7 @@ CMD Line Goals:
 - 
 CMD Line Procedures:
 
-## # Current:
+## Current:
  Juniors
 - Talon P.
 - Luke T.
