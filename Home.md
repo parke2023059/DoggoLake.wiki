@@ -10,7 +10,7 @@ Have the dog speak Chat GPT's response
 - Connect microphone into Chat GPT
 - Speak what Chat GPT responds with
 - secure all needed devices onto robot dog's back
-
+#
 
 ### Fusion 360 Goals (juniors):
 - attach base plate onto Robot Dog (done)
@@ -26,15 +26,7 @@ CMD Line Goals:
 - 
 CMD Line Procedures:
 
-## Current:
- Juniors
-- Talon P.
-- Luke T.
 
- Seniors
-- Parker F.
-- Jayson Z.
-#
 ## Go 1 Robot Leg Calibration
 
 1.  Turn robot battery on and wait for the robot to stand up.
