@@ -38,7 +38,7 @@ Current:
 - Talon P.
 - Luke T.
 
-##Seniors
+## Seniors
 - Parker F.
 - Jayson Z.
 
