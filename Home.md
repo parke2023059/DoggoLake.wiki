@@ -12,13 +12,13 @@ Have the dog speak Chat GPT's response
 - secure all needed devices onto robot dog's back
 
 
-Fusion 360 Goals:
+### Fusion 360 Goals:
 - attach a base plate into Robot Dog
 - secure Base plate
 - Create removable shell for Base plate
 - attach Mic and speaker to Base plate
 
-Fusion 360 Poceudures:
+### Fusion 360 Poceudures:
 - Fusion 360 https://www.autodesk.com/products/fusion-360/personal Click "Get Fusion 360 for personal use" -> create an account ->
 
 
