@@ -1,4 +1,9 @@
 Welcome to the DoggoLake wiki!
+
+
+
+# Go 1 Robot Leg Calibration
+
 1.  Turn robot battery on and wait for the robot to stand up.
 
 2.  Press (L2 + A) once, then press (L2 + A) again,  then press (L2 + B) to make the  robot lie down.
