@@ -23,7 +23,7 @@ Have the dog speak Chat GPT's response
 #
 
 CMD Line Goals:
-- 
+-
 ### CMD Line Procedures:
 
 ### Go 1 Robot Leg Calibration
