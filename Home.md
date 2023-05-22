@@ -18,9 +18,9 @@ Have the dog speak Chat GPT's response
 - Create removable shell for Base plate
 - attach Mic/Speaker to Base plate
 
-### Fusion 360 Procedures:
+ Fusion 360 Procedures:
 - Fusion 360 https://www.autodesk.com/products/fusion-360/personal Click "Get Fusion 360 for personal use" -> create an account ->
-
+###
 
 CMD Line Goals:
 - 
