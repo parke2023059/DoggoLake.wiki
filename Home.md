@@ -34,7 +34,7 @@ CMD Line Procedures:
  Seniors
 - Parker F.
 - Jayson Z.
-
+#
 # Go 1 Robot Leg Calibration
 
 1.  Turn robot battery on and wait for the robot to stand up.
