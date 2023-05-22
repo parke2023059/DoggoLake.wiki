@@ -26,7 +26,7 @@
 
 
 
-#Basic Terminal Commands
+# Basic Terminal Commands
 -cd
 cd changes your directory. This takes a argument
 
