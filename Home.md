@@ -26,12 +26,12 @@ CMD Line Goals:
 - 
 CMD Line Procedures:
 
-## Current:
-# Juniors
+## # Current:
+ Juniors
 - Talon P.
 - Luke T.
 
-# Seniors
+ Seniors
 - Parker F.
 - Jayson Z.
 
