@@ -20,10 +20,13 @@
 
 10.  Position the legs properly with the knees and feet touching the ground and the robot flat against the ground, then restart the battery and move the robot with the controller to check calibration. The robot should move straight ahead and not drift to the right or the left. 
 
+
+
+
+
+
+
 #Basic Terminal Commands
-
-
-
 -cd
 cd changes your directory. This takes a argument
 
