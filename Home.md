@@ -5,7 +5,7 @@ Using Chat GPT, have the dog create a response.
 Have the dog speak Chat GPT's response
 
 
-Main Goals:
+### Main Goals:
 - Connect into a robot dog (ButterDog)
 - Connect microphone into Chat GPT
 - Speak what Chat GPT responds with
