@@ -112,3 +112,14 @@ opens audio gui
 
 
 - git clone --single-branch --branch main parker-dev https://github.com/parke2023059/DoggoLake.git
+##
+## Current:
+ Juniors
+- Talon P.
+- Luke T.
+
+ Seniors
+- Parker F.
+- Jayson Z.
+## Former:
+#
