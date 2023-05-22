@@ -1,5 +1,10 @@
 # Doggo Lake Project
 
+## DoggoLake Progress
+- This project is still heavily under development
+- Some parts of the robot dog module are non functional and may be removed in the future
+
+
 ## Goal:
 - Have the robot dog be able to receive input after hearing a keyword. (like an Alexa)
 - Using Chat GPT, have the dog create a response.
