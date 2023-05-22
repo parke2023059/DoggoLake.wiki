@@ -19,3 +19,64 @@
 9.  Turn the battery off.
 
 10.  Position the legs properly with the knees and feet touching the ground and the robot flat against the ground, then restart the battery and move the robot with the controller to check calibration. The robot should move straight ahead and not drift to the right or the left. 
+
+#Basic Terminal Commands
+
+
+
+-cd
+cd changes your directory. This takes a argument
+
+EX: cd Documents/DoggoLake
+
+cd .. goes back a directory
+EX2: cd ..
+
+
+
+-touch
+touch creates a file. This takes one argument.you must add the file extension to the end of the name.
+
+EX: touch test.txt
+EX2: touch app.py
+
+
+
+-rm
+rm removes a file/directory. this takes one argument. this argument can be a *, this will remove everything in that directory. 
+
+EX: rm app.py
+EX2: rm DoggoLake/
+EX3: rm *
+
+
+-rm -rf
+removes non empty folders
+
+
+-mv
+mv is used to move files. this can also be used to rename files. mv takes two arguments
+
+EX: mv Documents/app.py Documents/test.py
+EX2: mv Documents/app.py Videos/app.py
+
+-nono
+text editor
+ -ctrl s/z
+
+-python3
+run python
+
+-pip3 
+download python module
+
+-mkdir/rmdir
+make/remove directory
+
+
+
+-sudo alsamixer
+opens audio gui
+
+
+- git clone --single-branch --branch main parker-dev https://github.com/parke2023059/DoggoLake.git
