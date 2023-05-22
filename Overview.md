@@ -19,7 +19,7 @@ Have the dog speak Chat GPT's response
 - attach Mic/Speaker to Base plate
 
 ### Fusion 360 Procedures:
-- Fusion 360 https://www.autodesk.com/products/fusion-360/personal Click "Get Fusion 360 for personal use" -> create an account -> Go to Email for activation -> Sign In -> Click "Get Started" -> Open installer -> Sign In
+- Downloading Fusion 360: Open this link: https://www.autodesk.com/products/fusion-360/personal -> Click "Get Fusion 360 for personal use" -> create an account -> Go to Email for activation -> Sign In -> Click "Get Started" -> Open installer -> Sign In
 #
 
 CMD Line Goals:
