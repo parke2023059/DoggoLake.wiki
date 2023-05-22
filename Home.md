@@ -122,5 +122,5 @@ opens audio gui
 - Parker F.
 - Jayson Z.
 #
-##Former:
+## Former:
 #
