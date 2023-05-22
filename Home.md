@@ -1,9 +1,9 @@
 # Doggo Lake Project
 
 ## Goal:
--Have the robot dog be able to receive input after hearing a keyword. (like an Alexa)
--Using Chat GPT, have the dog create a response.
--Have the dog speak Chat GPT's response
+- Have the robot dog be able to receive input after hearing a keyword. (like an Alexa)
+- Using Chat GPT, have the dog create a response.
+- Have the dog speak Chat GPT's response
 
 ## Main Goals:
 - Connect into a robot dog (ButterDog)
